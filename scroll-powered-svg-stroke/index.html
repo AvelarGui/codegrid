@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Draw SVG Stroke on scroll | Codepen</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <section class="hero">
+            <h1>Designed to keep information clear and conected</h1>
+        </section>
+
+        <section class="spotlight">
+            <div class="row">
+                <div class="img"><img src="img_1.svg"></div>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="card">
+                        <h2>A cleaner way to handle incoming updates</h2>
+                        <p>Instead of showing every message or notification intantly, the app groups related items and presents them in an organization panel</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="img"><img src="img_2.svg"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col"><img src="img_3.svg"></div>
+                <div class="col">
+                    <div class="card">
+                        <h2>Built for increasing information demands</h2>
+                        <p>Whether it is files, notes or incoming messages, the app sorts and prioritizes items automatically. It prevents clutter and helps maintain clarity during busy periods.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="img"><img src="img_4.svg"></div>
+            </div>
+            <div class="svg-path">
+                <svg width="1313" height="2497" viewBox="0 0 1313 2497" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path id="stoke-path" d="M795.77 60.0066C795.77 60.0066 181.551 138.696 155.571 591.528C129.591 1044.36 1527.82 572.41 1204.43 1490.51C1021.91 2008.67 -211.856 1886.18 114.746 1320.51C441.348 754.845 851.442 1618.94 795.771 2437.01" stroke-width="120" stroke-linecap="round" stroke="#FF5F0A"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="outro">
+            <h1>Clearer organization ready for whatever comes next</h1>
+        </section>
+        <script type="importmap">
+            {
+                "imports": {
+                    "gsap": "https://cdn.jsdelivr.net/npm/gsap@3/+esm",
+                    "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3/ScrollTrigger/+esm",
+                    "lenis": "https://cdn.jsdelivr.net/npm/lenis@1/+esm"
+                }
+            }
+        </script>
+        <script type="module" src="scripts.js"></script>
+    </body>
+</html>
