@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #0f0f0f;
+}
+
+html,
+body {
+  font-family: "Google Sans Flex", sans-serif;
+  background: #c6d5c6;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1;
+}
+
+.nav .logo,
+.nav .nav-item {
+  margin: 2em;
+  font-weight: 400;
+  font-size: 1.5vw;
+  list-style: none;
+}
+
+.nav .nav-links {
+  display: flex;
+}
+
+h1 {
+  width: 80%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10vw;
+  text-align: center;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Cortina preta: o TransitionProvider troca o transform-origin entre bottom (cobrir) e top (revelar). */
+.curtain {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  background: #0f0f0f;
+  z-index: 10;
+  pointer-events: none;
+}
